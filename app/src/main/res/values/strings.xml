@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Navisense</string>
+    <string name="back_arrow">←</string>
+    <string name="menu_icon">☰</string>
+
+    <!-- Login -->
+    <string name="welcome">Welcome</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="hint_enter_email">Enter Email</string>
+    <string name="hint_enter_password">Enter Password</string>
+    <string name="login">Login</string>
+
+    <!-- Dashboard -->
+    <string name="home_dashboard">Home Dashboard</string>
+    <string name="start_navigation">Start\nNavigation</string>
+    <string name="select_floor">Select\nFloor</string>
+    <string name="building_info_button">Building\nInformation</string>
+    <string name="recent_route">Recent\nRoute</string>
+    <string name="quick_search">Quick\nSearch</string>
+    <string name="logout">Logout</string>
+
+    <!-- Floor -->
+    <string name="select_floor_title">Select Floor</string>
+    <string name="choose_your_floor">Choose Your Floor</string>
+    <string name="ground_floor">Ground Floor</string>
+    <string name="first_floor">First Floor</string>
+    <string name="second_floor">Second Floor</string>
+
+    <!-- Destination -->
+    <string name="select_destination">Select Destination</string>
+    <string name="choose_destination">Choose Destination</string>
+    <string name="library">Library</string>
+    <string name="computer_lab">Computer Lab</string>
+    <string name="office">Office</string>
+    <string name="cafeteria">Cafeteria</string>
+
+    <!-- Building Information -->
+    <string name="building_information">Building Information</string>
+    <string name="building_ground_floor_info">Ground Floor\nLibrary, Cafeteria</string>
+    <string name="building_first_floor_info">First Floor\nComputer Lab, Offices</string>
+    <string name="building_second_floor_info">Second Floor\nConference Room, Labs</string>
+
+    <!-- Map & Guide -->
+    <string name="indoor_map">Indoor Map</string>
+    <string name="default_map_info">Floor: Ground Floor\nDestination: Library</string>
+    <string name="navigation_guide">Navigation Guide</string>
+    <string name="guide_step1">1.   Start from Entrance.</string>
+    <string name="guide_step2">2.   Follow the path.</string>
+    <string name="guide_step3">3.   Reach your Destination.</string>
+    <string name="finish">Finish</string>
+
+    <!-- Help & Emergency -->
+    <string name="help_emergency">Help &amp; Emergency</string>
+    <string name="reception">Reception</string>
+    <string name="emergency_exit">Emergency Exit</string>
+    <string name="security_desk">Security Desk</string>
+    <string name="contact_help">Contact Help</string>
+
+    <!-- Search History & Recent Route -->
+    <string name="search_history">Search History</string>
+    <string name="previous_searches">Previous Searches</string>
+    <string name="open_again">Open Again</string>
+    <string name="clear_history">Clear History</string>
+    <string name="recent_route_title">Recent Route</string>
+    <string name="your_last_route">Your Last Route</string>
+    <string name="default_recent_route_text">Floor: First Floor\nDestination: Computer Lab</string>
+    <string name="open_route">Open Route</string>
+</resources>
